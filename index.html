@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Developer Portfolio | Java + React</title>
+    <meta name="description" content="Professional portfolio of a Full Stack Developer specializing in Java and React">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">Veeresh M S</div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+    <li><a href="#home" class="nav-link">Home</a></li>
+    <li><a href="#about" class="nav-link">About</a></li>
+    <li><a href="#skills" class="nav-link">Skills</a></li>
+    <li><a href="#projects" class="nav-link">Projects</a></li>
+    <li><a href="#experience" class="nav-link">Experience</a></li>
+    <li><a href="#education" class="nav-link">Education</a></li>
+    <li><a href="#certifications" class="nav-link">Certifications</a></li>
+     <li><a href="#resume" class="nav-link">Resume</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
+</ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <div class="hero-background">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+    </div>
+    <div class="hero-content">
+        <!-- NEW: Profile Image -->
+        <!-- <div class="profile-image-container">
+            <img src="https://via.placeholder.com/200" alt="Profile Photo" class="profile-image">
+            <div class="profile-ring"></div>
+        </div> -->
+        
+        <h1 class="hero-title fade-in">Hi, I'm a Full Stack Developer</h1>
+        <div class="hero-subtitle">
+            <span class="typing-text" id="typingText"></span>
+            <span class="cursor">|</span>
+        </div>
+        <div class="hero-buttons">
+            <a href="veeresh.pdf" class="btn btn-primary" download>
+                <i class="fas fa-download"></i> Download Resume
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+                <i class="fas fa-code"></i> View My Projects
+            </a>
+            
+        </div>
+    </div>
+    
+</section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p class="about-text">
+                    I'm a passionate Full Stack Developer with expertise in Java and React, dedicated to building scalable and efficient web applications. With a strong foundation in both backend and frontend technologies, I create seamless user experiences backed by robust server-side logic. My approach combines clean code principles with modern development practices to deliver high-quality solutions.
+                </p>
+                <div class="strengths-grid">
+                    <div class="strength-card">
+                        <i class="fas fa-brain"></i>
+                        <h3>Analytical Thinker</h3>
+                    </div>
+                    <div class="strength-card">
+                        <i class="fas fa-code"></i>
+                        <h3>Clean Code Enthusiast</h3>
+                    </div>
+                    <div class="strength-card">
+                        <i class="fas fa-bug"></i>
+                        <h3>Strong Debugger</h3>
+                    </div>
+                    <div class="strength-card">
+                        <i class="fas fa-users"></i>
+                        <h3>Team Collaborator</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-content">
+                <div class="skills-category">
+                    <h3 class="category-title">Frontend</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle" stroke="#e5e7eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle progress-ring-circle-fill" stroke="#2563eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" data-percent="90"/>
+                            </svg>
+                            <div class="skill-info">
+                                <span class="skill-name">HTML</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle" stroke="#e5e7eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle progress-ring-circle-fill" stroke="#2563eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" data-percent="85"/>
+                            </svg>
+                            <div class="skill-info">
+                                <span class="skill-name">CSS</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle" stroke="#e5e7eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle progress-ring-circle-fill" stroke="#2563eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" data-percent="80"/>
+                            </svg>
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle" stroke="#e5e7eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle progress-ring-circle-fill" stroke="#2563eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" data-percent="85"/>
+                            </svg>
+                            <div class="skill-info">
+                                <span class="skill-name">React</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3 class="category-title">Backend</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle" stroke="#e5e7eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle progress-ring-circle-fill" stroke="#0891b2" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" data-percent="90"/>
+                            </svg>
+                            <div class="skill-info">
+                                <span class="skill-name">Java</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle" stroke="#e5e7eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle progress-ring-circle-fill" stroke="#0891b2" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" data-percent="85"/>
+                            </svg>
+                            <div class="skill-info">
+                                <span class="skill-name">Spring Boot</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle" stroke="#e5e7eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle progress-ring-circle-fill" stroke="#0891b2" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" data-percent="88"/>
+                            </svg>
+                            <div class="skill-info">
+                                <span class="skill-name">REST API</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle" stroke="#e5e7eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle progress-ring-circle-fill" stroke="#0891b2" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" data-percent="82"/>
+                            </svg>
+                            <div class="skill-info">
+                                <span class="skill-name">MySQL</span>
+                                <span class="skill-percent">82%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3 class="category-title">Tools</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle" stroke="#e5e7eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle progress-ring-circle-fill" stroke="#6366f1" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" data-percent="88"/>
+                            </svg>
+                            <div class="skill-info">
+                                <span class="skill-name">Git</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle" stroke="#e5e7eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle progress-ring-circle-fill" stroke="#6366f1" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" data-percent="85"/>
+                            </svg>
+                            <div class="skill-info">
+                                <span class="skill-name">Postman</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle" stroke="#e5e7eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle progress-ring-circle-fill" stroke="#6366f1" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" data-percent="90"/>
+                            </svg>
+                            <div class="skill-info">
+                                <span class="skill-name">VS Code</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle" stroke="#e5e7eb" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle progress-ring-circle-fill" stroke="#6366f1" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" data-percent="80"/>
+                            </svg>
+                            <div class="skill-info">
+                                <span class="skill-name">Maven</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80" alt="MediLink Project">
+                        <div class="project-overlay">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">MediLink – Smart Medical Record Manager</h3>
+                        <p class="project-description">
+                            A comprehensive healthcare management system built with Java Spring Boot backend and React frontend. Features patient management, appointment scheduling, doctor records, and secure medical report storage with role-based access control.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">Java</span>
+                            <span class="tech-badge">Spring Boot</span>
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">MySQL</span>
+                        </div>
+                        <!-- <div class="project-links">
+                            <a href="#" class="project-btn">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="#" class="project-btn">
+                                <i class="fab fa-github"></i> Source Code
+                            </a>
+                        </div> -->
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1557821552-17105176677c?w=800&q=80" alt="EcoCart Project">
+                        <div class="project-overlay">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">EcoCart – Minimal E-commerce Backend</h3>
+                        <p class="project-description">
+                            A RESTful e-commerce API built with Java Spring Boot featuring JWT authentication, product catalog management, shopping cart operations, order processing, and pagination. Includes comprehensive API documentation and unit testing.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">Java</span>
+                            <span class="tech-badge">Spring Boot</span>
+                            <span class="tech-badge">REST API</span>
+                            <span class="tech-badge">JWT</span>
+                        </div>
+                        <!-- <div class="project-links">
+                            <a href="#" class="project-btn">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="#" class="project-btn">
+                                <i class="fab fa-github"></i> Source Code
+                            </a>
+                        </div> -->
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?w=800&q=80" alt="SkillQuest Project">
+                        <div class="project-overlay">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">SkillQuest – Online Learning Tracker</h3>
+                        <p class="project-description">
+                            An interactive learning platform combining React frontend with Java backend to track online courses, monitor progress, maintain study streaks, and visualize learning analytics. Features gamification elements to boost engagement and motivation.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Java</span>
+                            <span class="tech-badge">Spring Boot</span>
+                            <span class="tech-badge">MySQL</span>
+                        </div>
+                        <!-- <div class="project-links">
+                            <a href="#" class="project-btn">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="#" class="project-btn">
+                                <i class="fab fa-github"></i> Source Code
+                            </a>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2023 - 2024</div>
+                        <h3 class="timeline-title">Java Backend Intern</h3>
+                        <h4 class="timeline-company">TechVision Solutions</h4>
+                        <ul class="timeline-responsibilities">
+                            <li>Developed RESTful APIs using Java Spring Boot for client projects</li>
+                            <li>Optimized database queries reducing response time by 40%</li>
+                            <li>Implemented JWT authentication and role-based access control</li>
+                            <li>Collaborated with frontend team for seamless API integration</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2022 - 2023</div>
+                        <h3 class="timeline-title">Frontend React Training Program</h3>
+                        <h4 class="timeline-company">CodeCraft Academy</h4>
+                        <ul class="timeline-responsibilities">
+                            <li>Completed intensive React development bootcamp with hands-on projects</li>
+                            <li>Built 10+ responsive web applications using React and modern CSS</li>
+                            <li>Learned state management with Redux and React Context API</li>
+                            <li>Integrated RESTful APIs and handled asynchronous operations</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education" id="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-grid">
+                <!-- Education 1 -->
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="education-content">
+                        <div class="education-year">2022 - 2025</div>
+                        <h3 class="education-degree">Bachelor of Technology in Information Science</h3>
+                        <h4 class="education-institution">Visvesvaraya Technological University</h4>
+                        <p class="education-description">
+                            Specialized in Software Engineering and Database Management. Completed major projects in Full Stack Development. CGPA: 6.9/10
+                        </p>
+                        <div class="education-highlights">
+                            <!-- <span class="highlight-badge">Dean's List</span> -->
+                            <span class="highlight-badge">CGPA: 6.9/10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education 2 -->
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="education-content">
+                        <div class="education-year">2019 - 2022</div>
+                        <h3 class="education-degree">Diploma (Computer Science)</h3>
+                        <h4 class="education-institution">Department of Technical Education</h4>
+                        <p class="education-description">
+                            Diploma journey helped me grow both technically and personally, preparing me for higher studies and real-world development. Percentage: 70%
+                        </p>
+                        <div class="education-highlights">
+                            <!-- <span class="highlight-badge">Science Stream</span> -->
+                            <span class="highlight-badge"> Percentage:70%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications" id="certifications">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="certifications-grid">
+                <!-- Certification 1 -->
+                <div class="certification-card">
+                    <div class="certification-header">
+                        <div class="cert-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="cert-badge">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                    </div>
+                    <div class="certification-content">
+                        <h3 class="cert-title">Java-script Intermediate</h3>
+                        <p class="cert-issuer">
+                            <i class="fas fa-building"></i> Hackerrank
+                        </p>
+                        <p class="cert-date">
+                            <i class="fas fa-calendar-alt"></i> Issued: Dec 2025
+                        </p>
+                        <p class="cert-description">
+                            Aspiring Full-Stack Developer with growing expertise in Java and JavaScript. I am constantly learning, building projects, and improving my skills to become industry-ready.
+                        </p>
+                        <div class="cert-skills">
+                            <span class="skill-tag">Java-Script</span>
+
+                        </div>
+                        <a href="javascript_intermediate certificate.pdf" class="cert-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> View Credential
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Certification 2 -->
+                <div class="certification-card">
+                    <div class="certification-header">
+                        <div class="cert-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="cert-badge">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                    </div>
+                    <div class="certification-content">
+                        <h3 class="cert-title">Full Stack Java Technologist Intern</h3>
+                        <p class="cert-issuer">
+                            <i class="fas fa-building"></i> ARCHELOS INTELSENSE TECHNOLOGIES PRIVATE LIMITED
+                        </p>
+                        <p class="cert-date">
+                            <i class="fas fa-calendar-alt"></i> Issued: Feb 2025
+                        </p>
+                        <p class="cert-description">
+                            Full Stack Java Technologist Intern — skilled in backend development with Java & Spring Boot and creating responsive front-end interfaces using HTML, CSS, JavaScript. Always curious, always improving.
+                        </p>
+                        <div class="cert-skills">
+                            <span class="skill-tag">Html</span>
+                            <span class="skill-tag">Css</span>
+                            <span class="skill-tag">Java-Script</span>
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">Sql</span>
+                        </div>
+                        <a href="certificate.pdf" class="cert-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> View Credential
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Certification 3 -->
+                <div class="certification-card">
+                    <div class="certification-header">
+                        <div class="cert-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="cert-badge">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                    </div>
+                    <div class="certification-content">
+                        <h3 class="cert-title">SQL Advanced</h3>
+                        <p class="cert-issuer">
+                            <i class="fas fa-building"></i> Hackerrank
+                        </p>
+                        <p class="cert-date">
+                            <i class="fas fa-calendar-alt"></i> Issued: Dec 2023
+                        </p>
+                        <p class="cert-description">
+                            Advanced MySQL database management covering queries, indexing, optimization, stored procedures, and database design.
+                        </p>
+                        <div class="cert-skills">
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">Database</span>
+                        </div>
+                        <a href="sql_advanced certificate.pdf" class="cert-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> View Credential
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Certification 4
+                <div class="certification-card">
+                    <div class="certification-header">
+                        <div class="cert-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="cert-badge">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                    </div>
+                    <div class="certification-content">
+                        <h3 class="cert-title">REST API Development</h3>
+                        <p class="cert-issuer">
+                            <i class="fas fa-building"></i> LinkedIn Learning
+                        </p>
+                        <p class="cert-date">
+                            <i class="fas fa-calendar-alt"></i> Issued: September 2022
+                        </p>
+                        <p class="cert-description">
+                            Complete guide to building RESTful APIs with best practices, authentication, documentation, and testing strategies.
+                        </p>
+                        <div class="cert-skills">
+                            <span class="skill-tag">REST API</span>
+                            <span class="skill-tag">Postman</span>
+                            <span class="skill-tag">JWT</span>
+                        </div>
+                        <a href="#" class="cert-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> View Credential
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+    </section>
+     <!-- Resume Section -->
+    <section class="resume-section" id="resume">
+        <div class="container">
+            <h2 class="section-title">My Resume</h2>
+            <div class="resume-content">
+                <div class="resume-preview">
+                    <div class="resume-document">
+                        <div class="resume-header-preview">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <div class="resume-info">
+                            <h3 class="resume-title">Full Stack Developer Resume</h3>
+                            <p class="resume-description">
+                                Comprehensive resume showcasing my technical skills, project experience, education, and professional achievements in Java and React development.
+                            </p>
+                            <div class="resume-details">
+                                <div class="resume-detail-item">
+                                    <i class="fas fa-file-pdf"></i>
+                                    <span>PDF Format</span>
+                                </div>
+                                <div class="resume-detail-item">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>Updated: December 2025</span>
+                                </div>
+                                <div class="resume-detail-item">
+                                    <i class="fas fa-file-download"></i>
+                                    <span>Size: 245 KB</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="resume-actions">
+                    <h3 class="resume-actions-title">Download Options</h3>
+                    <p class="resume-actions-subtitle">Get a copy of my professional resume in your preferred format</p>
+                    
+                    <div class="resume-buttons">
+                        <a href="veeresh.pdf" class="resume-btn primary-resume-btn" download>
+                            <div class="btn-icon">
+                                <i class="fas fa-download"></i>
+                            </div>
+                            <div class="btn-text">
+                                <span class="btn-title">Download PDF</span>
+                                <span class="btn-subtitle">Complete resume with all details</span>
+                            </div>
+                        </a>
+                        
+                        <a href="veeresh.pdf" class="resume-btn secondary-resume-btn" target="_blank">
+                            <div class="btn-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <div class="btn-text">
+                                <span class="btn-title">View Online</span>
+                                <span class="btn-subtitle">Preview in your browser</span>
+                            </div>
+                        </a>
+                        
+                        <!-- <a href="#" class="resume-btn tertiary-resume-btn" download>
+                            <div class="btn-icon">
+                                <i class="fas fa-file-word"></i>
+                            </div>
+                            <div class="btn-text">
+                                <span class="btn-title">Download DOCX</span>
+                                <span class="btn-subtitle">Editable Word format</span>
+                            </div>
+                        </a> -->
+                    </div>
+                    
+                    <div class="resume-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-briefcase"></i>
+                            <div>
+                                <div class="stat-number">Fresher</div>
+                                <div class="stat-label">Years Experience</div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-project-diagram"></i>
+                            <div>
+                                <div class="stat-number">4+</div>
+                                <div class="stat-label">Projects Completed</div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-code"></i>
+                            <div>
+                                <div class="stat-number">8+</div>
+                                <div class="stat-label">Technologies</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p class="contact-intro">
+                    I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Feel free to reach out!
+                </p>
+                <form class="contact-form" id="contactForm">
+  <div class="form-group">
+    <label for="name">Name</label>
+    <input
+      type="text"
+      id="name"
+      name="from_name"
+      placeholder="Your Name"
+      required
+    >
+    <span class="error-message" id="nameError"></span>
+  </div>
+
+  <div class="form-group">
+    <label for="email">Email</label>
+    <input
+      type="email"
+      id="email"
+      name="from_email"
+      placeholder="your.email@example.com"
+      required
+    >
+    <span class="error-message" id="emailError"></span>
+  </div>
+
+  <div class="form-group">
+    <label for="message">Message</label>
+    <textarea
+      id="message"
+      name="message"
+      rows="5"
+      placeholder="Your message here..."
+      required
+    ></textarea>
+    <span class="error-message" id="messageError"></span>
+  </div>
+
+  <button type="submit" class="btn btn-primary btn-submit">
+    <i class="fas fa-paper-plane"></i> Send Message
+  </button>
+</form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Popup -->
+    <div class="success-popup" id="successPopup">
+        <div class="success-content">
+            <i class="fas fa-check-circle"></i>
+            <h3>Message Sent Successfully!</h3>
+            <p>Thank you for reaching out. I'll get back to you soon.</p>
+            <button class="btn btn-primary" id="closePopup">Close</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h3 class="footer-name">Veeresh M S</h3>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/veeresh-m-s-814300394/?" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="http://github.com/Veereshms7-bot/" target="_blank" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:veereshms007@example.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+                <p class="footer-text">Made with <span class="heart">❤️</span> using HTML, CSS, JS</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+<!-- Your JS file -->
+<script src="script.js"></script>
+</body>
+</html>
